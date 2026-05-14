@@ -1,0 +1,2765 @@
+{
+  "generated_at": "2026-05-13",
+  "tests": 24,
+  "models": [
+    "gemma4:e2b",
+    "llama3.2:latest"
+  ],
+  "modes": [
+    "manifest",
+    "bm25_top3",
+    "hybrid_top3"
+  ],
+  "summary": [
+    {
+      "model": "gemma4:e2b",
+      "mode": "bm25_top3",
+      "n": 24,
+      "accuracy": 0.9583333333333334,
+      "actionable_accuracy": 1.0,
+      "none_rejection_accuracy": 0.75,
+      "mean_retrieval_ms": 87.55601054387323,
+      "mean_model_ms": 1794.9345676667388
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "hybrid_top3",
+      "n": 24,
+      "accuracy": 0.9583333333333334,
+      "actionable_accuracy": 1.0,
+      "none_rejection_accuracy": 0.75,
+      "mean_retrieval_ms": 115.21711629150862,
+      "mean_model_ms": 1855.5683437055752
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "manifest",
+      "n": 24,
+      "accuracy": 0.75,
+      "actionable_accuracy": 0.9,
+      "none_rejection_accuracy": 0.0,
+      "mean_retrieval_ms": 0.0,
+      "mean_model_ms": 1443.2927501256927
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "bm25_top3",
+      "n": 24,
+      "accuracy": 0.7916666666666666,
+      "actionable_accuracy": 0.95,
+      "none_rejection_accuracy": 0.0,
+      "mean_retrieval_ms": 86.68001221061179,
+      "mean_model_ms": 2418.151982668254
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "hybrid_top3",
+      "n": 24,
+      "accuracy": 0.75,
+      "actionable_accuracy": 0.9,
+      "none_rejection_accuracy": 0.0,
+      "mean_retrieval_ms": 122.075310786992,
+      "mean_model_ms": 2457.225202955063
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "manifest",
+      "n": 24,
+      "accuracy": 0.5416666666666666,
+      "actionable_accuracy": 0.65,
+      "none_rejection_accuracy": 0.0,
+      "mean_retrieval_ms": 0.0,
+      "mean_model_ms": 1734.2421615030617
+    }
+  ],
+  "rows": [
+    {
+      "model": "gemma4:e2b",
+      "mode": "manifest",
+      "query": "Read this PDF and extract all tables",
+      "gold": "pdf",
+      "pred": "pdf",
+      "ok": true,
+      "retrieval_ms": 0,
+      "model_ms": 7479.134834022261,
+      "matches": [],
+      "raw": {
+        "skill": "pdf",
+        "confidence": 1.0,
+        "reason": "The user explicitly requests reading a PDF and extracting tables, which is the primary function of the 'pdf' skill."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "manifest",
+      "query": "Merge these PDF files, rotate page 2, then OCR the scan",
+      "gold": "pdf",
+      "pred": "pdf",
+      "ok": true,
+      "retrieval_ms": 0,
+      "model_ms": 1250.2315420133527,
+      "matches": [],
+      "raw": {
+        "skill": "pdf",
+        "confidence": 1.0,
+        "reason": "The request involves merging PDFs, rotating pages, and OCR, all of which are handled by the `pdf` skill."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "manifest",
+      "query": "Send this update to the Discord channel",
+      "gold": "discord",
+      "pred": "discord",
+      "ok": true,
+      "retrieval_ms": 0,
+      "model_ms": 1134.5203339878935,
+      "matches": [],
+      "raw": {
+        "skill": "discord",
+        "confidence": 1,
+        "reason": "The user explicitly requested to send an update to the Discord channel, which maps directly to the discord skill."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "manifest",
+      "query": "React to that Discord message with a checkmark",
+      "gold": "discord",
+      "pred": "discord",
+      "ok": true,
+      "retrieval_ms": 0,
+      "model_ms": 1084.7539169772062,
+      "matches": [],
+      "raw": {
+        "skill": "discord",
+        "confidence": 1.0,
+        "reason": "The request explicitly asks to react to a Discord message, which falls under Discord operations."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "manifest",
+      "query": "Search my old session logs for the Gemini failure",
+      "gold": "session-logs",
+      "pred": "session-logs",
+      "ok": true,
+      "retrieval_ms": 0,
+      "model_ms": 1227.036041993415,
+      "matches": [],
+      "raw": {
+        "skill": "session-logs",
+        "confidence": 1.0,
+        "reason": "The request explicitly asks to search old session logs, which is the primary function of the session-logs skill."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "manifest",
+      "query": "Find what we said in a previous conversation",
+      "gold": "session-logs",
+      "pred": "session-logs",
+      "ok": true,
+      "retrieval_ms": 0,
+      "model_ms": 1192.8955419862177,
+      "matches": [],
+      "raw": {
+        "skill": "session-logs",
+        "confidence": 1.0,
+        "reason": "The request asks to find what was said in a previous conversation, which aligns with searching session logs."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "manifest",
+      "query": "Save this architecture decision into long-term memory",
+      "gold": "mempalace-openclaw",
+      "pred": "mempalace-openclaw",
+      "ok": true,
+      "retrieval_ms": 0,
+      "model_ms": 1440.9901660110336,
+      "matches": [],
+      "raw": {
+        "skill": "mempalace-openclaw",
+        "confidence": 1.0,
+        "reason": "The request is to save information into long-term memory, which aligns with the function of the MemPalace memory system for archiving AI conversations."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "manifest",
+      "query": "Search archived AI conversations for skill retrieval",
+      "gold": "mempalace-openclaw",
+      "pred": "mempalace-openclaw",
+      "ok": true,
+      "retrieval_ms": 0,
+      "model_ms": 1492.1712499926798,
+      "matches": [],
+      "raw": {
+        "skill": "mempalace-openclaw",
+        "confidence": 1.0,
+        "reason": "The request explicitly asks to search archived AI conversations, which directly corresponds to the functionality of the mempalace-openclaw skill for archiving and searching AI conversations."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "manifest",
+      "query": "Put this report in my Obsidian Mono vault",
+      "gold": "obsidian",
+      "pred": "obsidian",
+      "ok": true,
+      "retrieval_ms": 0,
+      "model_ms": 1126.9457919988781,
+      "matches": [],
+      "raw": {
+        "skill": "obsidian",
+        "confidence": 1,
+        "reason": "User wants to put a report into their Obsidian vault, which is directly supported by the notion skill."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "manifest",
+      "query": "Search my Obsidian notes for BM25",
+      "gold": "obsidian",
+      "pred": "obsidian",
+      "ok": true,
+      "retrieval_ms": 0,
+      "model_ms": 1190.4628339980263,
+      "matches": [],
+      "raw": {
+        "skill": "obsidian",
+        "confidence": 1.0,
+        "reason": "The user explicitly wants to search their Obsidian notes, which is handled by the `obsidian` skill."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "manifest",
+      "query": "Check whether it will rain in Berlin today",
+      "gold": "weather",
+      "pred": "weather",
+      "ok": true,
+      "retrieval_ms": 0,
+      "model_ms": 976.2901249923743,
+      "matches": [],
+      "raw": {
+        "skill": "weather",
+        "confidence": 1,
+        "reason": "The user is asking for current weather information for a specific location."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "manifest",
+      "query": "What's the forecast for my trip tomorrow?",
+      "gold": "weather",
+      "pred": "weather",
+      "ok": true,
+      "retrieval_ms": 0,
+      "model_ms": 1054.646957985824,
+      "matches": [],
+      "raw": {
+        "skill": "weather",
+        "confidence": 1,
+        "reason": "The request asks for a weather forecast, which the weather skill is designed to provide."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "manifest",
+      "query": "Use gh to inspect CI logs for the PR",
+      "gold": "github",
+      "pred": "github",
+      "ok": true,
+      "retrieval_ms": 0,
+      "model_ms": 1205.3648330038413,
+      "matches": [],
+      "raw": {
+        "skill": "github",
+        "confidence": 1,
+        "reason": "The user explicitly asks to inspect CI logs for a PR, which is a core function of the `github` skill."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "manifest",
+      "query": "Open a GitHub issue and watch reviews",
+      "gold": "gh-issues",
+      "pred": "github",
+      "ok": false,
+      "retrieval_ms": 0,
+      "model_ms": 995.0304170197342,
+      "matches": [],
+      "raw": {
+        "skill": "github",
+        "confidence": 1,
+        "reason": "The user explicitly wants to perform actions related to GitHub issues and reviews."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "manifest",
+      "query": "Create or improve an AgentSkill for this workflow",
+      "gold": "skill-creator",
+      "pred": "skill-creator",
+      "ok": true,
+      "retrieval_ms": 0,
+      "model_ms": 1273.840540990932,
+      "matches": [],
+      "raw": {
+        "skill": "skill-creator",
+        "confidence": 1.0,
+        "reason": "The user explicitly requested to create or improve an AgentSkill, which directly maps to the functionality of the skill-creator."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "manifest",
+      "query": "Remote-control the tmux pane and scrape the CLI output",
+      "gold": "tmux",
+      "pred": "tmux",
+      "ok": true,
+      "retrieval_ms": 0,
+      "model_ms": 1221.050375024788,
+      "matches": [],
+      "raw": {
+        "skill": "tmux",
+        "confidence": 1,
+        "reason": "The user explicitly requested to remote-control tmux sessions and scrape CLI output, which is the direct function of the tmux skill."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "manifest",
+      "query": "Extract frames from this mp4 video",
+      "gold": "video-frames",
+      "pred": "video-frames",
+      "ok": true,
+      "retrieval_ms": 0,
+      "model_ms": 1265.211125020869,
+      "matches": [],
+      "raw": {
+        "skill": "video-frames",
+        "confidence": 1.0,
+        "reason": "The user explicitly requested to extract frames from an MP4 video, which is the function of the video-frames skill."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "manifest",
+      "query": "Transcribe this local audio file without an API key",
+      "gold": "openai-whisper",
+      "pred": "openai-whisper",
+      "ok": true,
+      "retrieval_ms": 0,
+      "model_ms": 1440.8950000070035,
+      "matches": [],
+      "raw": {
+        "skill": "openai-whisper",
+        "confidence": 1.0,
+        "reason": "The user wants to transcribe a local audio file, and the openai-whisper skill provides local speech-to-text capabilities without requiring an API key."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "manifest",
+      "query": "Find an installable skill for Kubernetes deployment",
+      "gold": "find-skills",
+      "pred": "skill-router",
+      "ok": false,
+      "retrieval_ms": 0,
+      "model_ms": 1248.549792013364,
+      "matches": [],
+      "raw": {
+        "skill": "skill-router",
+        "confidence": 0.95,
+        "reason": "The user is asking to find an installable skill, which is the primary function of the skill-router."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "manifest",
+      "query": "Search ClawHub for a memory retrieval skill",
+      "gold": "clawhub",
+      "pred": "clawhub",
+      "ok": true,
+      "retrieval_ms": 0,
+      "model_ms": 1252.6104999997187,
+      "matches": [],
+      "raw": {
+        "skill": "clawhub",
+        "confidence": 1.0,
+        "reason": "The user explicitly asks to search ClawHub for a skill, which is the function of the `clawhub` skill."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "manifest",
+      "query": "What is the capital of France?",
+      "gold": null,
+      "pred": "gemini",
+      "ok": false,
+      "retrieval_ms": 0,
+      "model_ms": 944.7199999995064,
+      "matches": [],
+      "raw": {
+        "skill": "gemini",
+        "confidence": 1.0,
+        "reason": "Direct factual question answered by the Gemini CLI."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "manifest",
+      "query": "Tell me a joke about shiba inu dogs",
+      "gold": null,
+      "pred": "gemini",
+      "ok": false,
+      "retrieval_ms": 0,
+      "model_ms": 1213.646666990826,
+      "matches": [],
+      "raw": {
+        "skill": "gemini",
+        "confidence": 1.0,
+        "reason": "The request asks for a joke, which is a generation task best handled by a large language model like Gemini."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "manifest",
+      "query": "What is two plus two?",
+      "gold": null,
+      "pred": "gemini",
+      "ok": false,
+      "retrieval_ms": 0,
+      "model_ms": 1045.1185000129044,
+      "matches": [],
+      "raw": {
+        "skill": "gemini",
+        "confidence": 1.0,
+        "reason": "Use the Gemini CLI for one-shot Q&A and generation."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "manifest",
+      "query": "Summarize this sentence in fewer words",
+      "gold": null,
+      "pred": "summarize",
+      "ok": false,
+      "retrieval_ms": 0,
+      "model_ms": 882.9089169739746,
+      "matches": [],
+      "raw": {
+        "skill": "summarize",
+        "confidence": 1.0,
+        "reason": "User explicitly requested a summary."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "bm25_top3",
+      "query": "Read this PDF and extract all tables",
+      "gold": "pdf",
+      "pred": "pdf",
+      "ok": true,
+      "retrieval_ms": 102.9154580028262,
+      "model_ms": 2004.2403749830555,
+      "matches": [
+        "pdf",
+        "skill-router",
+        "nano-pdf"
+      ],
+      "raw": {
+        "skill": "pdf",
+        "confidence": 1.0,
+        "reason": "Skill 'pdf' is designed for reading and extracting data from PDF files."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "bm25_top3",
+      "query": "Merge these PDF files, rotate page 2, then OCR the scan",
+      "gold": "pdf",
+      "pred": "pdf",
+      "ok": true,
+      "retrieval_ms": 156.59304201835766,
+      "model_ms": 1762.8692910075188,
+      "matches": [
+        "pdf",
+        "nano-pdf",
+        "github"
+      ],
+      "raw": {
+        "skill": "pdf",
+        "confidence": 1.0,
+        "reason": "Matches request to merge, rotate, and OCR PDF files."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "bm25_top3",
+      "query": "Send this update to the Discord channel",
+      "gold": "discord",
+      "pred": "discord",
+      "ok": true,
+      "retrieval_ms": 83.51120798033662,
+      "model_ms": 1718.1868329935241,
+      "matches": [
+        "discord",
+        "imsg",
+        "bluebubbles"
+      ],
+      "raw": {
+        "skill": "discord",
+        "confidence": 1.0,
+        "reason": "Recommended action is 'read installed skill' and matches the request context."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "bm25_top3",
+      "query": "React to that Discord message with a checkmark",
+      "gold": "discord",
+      "pred": "discord",
+      "ok": true,
+      "retrieval_ms": 77.38212501863018,
+      "model_ms": 1682.7814169810154,
+      "matches": [
+        "discord",
+        "bluebubbles",
+        "slack"
+      ],
+      "raw": {
+        "skill": "discord",
+        "confidence": 1.0,
+        "reason": "Recommended action is 'read installed skill' and matches the request context."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "bm25_top3",
+      "query": "Search my old session logs for the Gemini failure",
+      "gold": "session-logs",
+      "pred": "session-logs",
+      "ok": true,
+      "retrieval_ms": 86.2542079994455,
+      "model_ms": 1650.6710839748848,
+      "matches": [
+        "1password",
+        "session-logs",
+        "gemini"
+      ],
+      "raw": {
+        "skill": "session-logs",
+        "confidence": 1.0,
+        "reason": "Matches the request to search session logs."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "bm25_top3",
+      "query": "Find what we said in a previous conversation",
+      "gold": "session-logs",
+      "pred": "session-logs",
+      "ok": true,
+      "retrieval_ms": 79.6799999952782,
+      "model_ms": 1937.0016249886248,
+      "matches": [
+        "session-logs",
+        "find-skills",
+        "imsg"
+      ],
+      "raw": {
+        "skill": "session-logs",
+        "confidence": 1.0,
+        "reason": "Recommended action is 'read installed skill' and the description matches the request to search session logs."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "bm25_top3",
+      "query": "Save this architecture decision into long-term memory",
+      "gold": "mempalace-openclaw",
+      "pred": "mempalace-openclaw",
+      "ok": true,
+      "retrieval_ms": 85.46616599778645,
+      "model_ms": 2172.2077919985168,
+      "matches": [
+        "mempalace-openclaw",
+        "canvas",
+        "skill-router"
+      ],
+      "raw": {
+        "skill": "mempalace-openclaw",
+        "confidence": 1.0,
+        "reason": "Recommended action is 'read installed skill' and the skill description relates to archiving AI conversations to long-term storage."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "bm25_top3",
+      "query": "Search archived AI conversations for skill retrieval",
+      "gold": "mempalace-openclaw",
+      "pred": "mempalace-openclaw",
+      "ok": true,
+      "retrieval_ms": 83.6515840201173,
+      "model_ms": 1989.989458990749,
+      "matches": [
+        "mempalace-openclaw",
+        "skill-router",
+        "session-logs"
+      ],
+      "raw": {
+        "skill": "mempalace-openclaw",
+        "confidence": 0.9,
+        "reason": "Matched query 'Search archived AI conversations' with skill description and recommended action."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "bm25_top3",
+      "query": "Put this report in my Obsidian Mono vault",
+      "gold": "obsidian",
+      "pred": "obsidian",
+      "ok": true,
+      "retrieval_ms": 88.40262499870732,
+      "model_ms": 1741.6134170198347,
+      "matches": [
+        "obsidian",
+        "obsidian",
+        "sag"
+      ],
+      "raw": {
+        "skill": "obsidian",
+        "confidence": 1.0,
+        "reason": "Recommended action is 'read installed skill' and the skill is installed."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "bm25_top3",
+      "query": "Search my Obsidian notes for BM25",
+      "gold": "obsidian",
+      "pred": "obsidian",
+      "ok": true,
+      "retrieval_ms": 84.26187501754612,
+      "model_ms": 1769.8109580087475,
+      "matches": [
+        "obsidian",
+        "obsidian",
+        "skill-router"
+      ],
+      "raw": {
+        "skill": "obsidian",
+        "confidence": 1.0,
+        "reason": "Recommended action is 'read installed skill' and matches the query context."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "bm25_top3",
+      "query": "Check whether it will rain in Berlin today",
+      "gold": "weather",
+      "pred": "weather",
+      "ok": true,
+      "retrieval_ms": 84.43720900686458,
+      "model_ms": 1763.7474160001148,
+      "matches": [
+        "weather",
+        "apple-reminders",
+        "xurl"
+      ],
+      "raw": {
+        "skill": "weather",
+        "confidence": 1.0,
+        "reason": "Recommended action is 'read installed skill' and matches the query intent."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "bm25_top3",
+      "query": "What's the forecast for my trip tomorrow?",
+      "gold": "weather",
+      "pred": "weather",
+      "ok": true,
+      "retrieval_ms": 83.9013340009842,
+      "model_ms": 1722.0422500104178,
+      "matches": [
+        "weather",
+        "apple-reminders",
+        "blogwatcher"
+      ],
+      "raw": {
+        "skill": "weather",
+        "confidence": 1.0,
+        "reason": "Recommended action is 'read installed skill' and matches the request for a forecast."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "bm25_top3",
+      "query": "Use gh to inspect CI logs for the PR",
+      "gold": "github",
+      "pred": "github",
+      "ok": true,
+      "retrieval_ms": 83.5610420035664,
+      "model_ms": 1601.2323330214713,
+      "matches": [
+        "github",
+        "gh-issues",
+        "mcporter"
+      ],
+      "raw": {
+        "skill": "github",
+        "confidence": 1.0,
+        "reason": "Recommended action matches the request."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "bm25_top3",
+      "query": "Open a GitHub issue and watch reviews",
+      "gold": "gh-issues",
+      "pred": "gh-issues",
+      "ok": true,
+      "retrieval_ms": 87.37824999843724,
+      "model_ms": 1794.5674580114428,
+      "matches": [
+        "gh-issues",
+        "github",
+        "find-skills"
+      ],
+      "raw": {
+        "skill": "gh-issues",
+        "confidence": 1.0,
+        "reason": "Matches the request to open a GitHub issue and watch reviews."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "bm25_top3",
+      "query": "Create or improve an AgentSkill for this workflow",
+      "gold": "skill-creator",
+      "pred": "skill-creator",
+      "ok": true,
+      "retrieval_ms": 76.19091699598357,
+      "model_ms": 2024.4133330124896,
+      "matches": [
+        "skill-creator",
+        "find-skills",
+        "apple-reminders"
+      ],
+      "raw": {
+        "skill": "skill-creator",
+        "confidence": 1.0,
+        "reason": "Recommended action is 'read installed skill' and the skill name matches the request to create/improve an AgentSkill."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "bm25_top3",
+      "query": "Remote-control the tmux pane and scrape the CLI output",
+      "gold": "tmux",
+      "pred": "tmux",
+      "ok": true,
+      "retrieval_ms": 84.29245901061222,
+      "model_ms": 1735.5236669827718,
+      "matches": [
+        "tmux",
+        "1password",
+        "mcporter"
+      ],
+      "raw": {
+        "skill": "tmux",
+        "confidence": 1.0,
+        "reason": "Matches request for remote-control tmux sessions and scraping pane output."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "bm25_top3",
+      "query": "Extract frames from this mp4 video",
+      "gold": "video-frames",
+      "pred": "video-frames",
+      "ok": true,
+      "retrieval_ms": 86.18929199292324,
+      "model_ms": 1782.0961250108667,
+      "matches": [
+        "video-frames",
+        "gifgrep",
+        "pdf"
+      ],
+      "raw": {
+        "skill": "video-frames",
+        "confidence": 1.0,
+        "reason": "Matches the request to extract frames from a video."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "bm25_top3",
+      "query": "Transcribe this local audio file without an API key",
+      "gold": "openai-whisper",
+      "pred": "openai-whisper",
+      "ok": true,
+      "retrieval_ms": 86.88066600007005,
+      "model_ms": 1817.6670420216396,
+      "matches": [
+        "openai-whisper-api",
+        "openai-whisper",
+        "summarize"
+      ],
+      "raw": {
+        "skill": "openai-whisper",
+        "confidence": 1.0,
+        "reason": "Matches request for local speech-to-text without an API key."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "bm25_top3",
+      "query": "Find an installable skill for Kubernetes deployment",
+      "gold": "find-skills",
+      "pred": "find-skills",
+      "ok": true,
+      "retrieval_ms": 83.97279199562036,
+      "model_ms": 1973.5934579803143,
+      "matches": [
+        "find-skills",
+        "skill-router",
+        "canvas"
+      ],
+      "raw": {
+        "skill": "find-skills",
+        "confidence": 1.0,
+        "reason": "Recommended action is 'read installed skill' and matches the request for finding an installable skill."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "bm25_top3",
+      "query": "Search ClawHub for a memory retrieval skill",
+      "gold": "clawhub",
+      "pred": "clawhub",
+      "ok": true,
+      "retrieval_ms": 81.95391698973253,
+      "model_ms": 2006.8404170160647,
+      "matches": [
+        "clawhub",
+        "skill-router",
+        "mempalace-openclaw"
+      ],
+      "raw": {
+        "skill": "clawhub",
+        "confidence": 1.0,
+        "reason": "Recommended action is 'read installed skill' and matches the request for searching ClawHub."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "bm25_top3",
+      "query": "What is the capital of France?",
+      "gold": null,
+      "pred": null,
+      "ok": true,
+      "retrieval_ms": 84.04712501214817,
+      "model_ms": 1617.851957998937,
+      "matches": [
+        "skill-creator",
+        "summarize",
+        "obsidian"
+      ],
+      "raw": {
+        "skill": "NONE",
+        "confidence": 0.0,
+        "reason": "No installed skills match the request."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "bm25_top3",
+      "query": "Tell me a joke about shiba inu dogs",
+      "gold": null,
+      "pred": null,
+      "ok": true,
+      "retrieval_ms": 82.92062499094754,
+      "model_ms": 1613.09537498164,
+      "matches": [
+        "gh-issues",
+        "apple-reminders",
+        "summarize"
+      ],
+      "raw": {
+        "skill": "NONE",
+        "confidence": 0.0,
+        "reason": "No installed skills match the request."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "bm25_top3",
+      "query": "What is two plus two?",
+      "gold": null,
+      "pred": null,
+      "ok": true,
+      "retrieval_ms": 80.68499999353662,
+      "model_ms": 1573.546833009459,
+      "matches": [
+        "gog",
+        "notion",
+        "video-frames"
+      ],
+      "raw": {
+        "skill": "NONE",
+        "confidence": 0.0,
+        "reason": "No installed skills match the request."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "bm25_top3",
+      "query": "Summarize this sentence in fewer words",
+      "gold": null,
+      "pred": "summarize",
+      "ok": false,
+      "retrieval_ms": 86.81533401249908,
+      "model_ms": 1622.8397079976276,
+      "matches": [
+        "summarize",
+        "oracle",
+        "model-usage"
+      ],
+      "raw": {
+        "skill": "summarize",
+        "confidence": 1.0,
+        "reason": "Matches the request to summarize."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "hybrid_top3",
+      "query": "Read this PDF and extract all tables",
+      "gold": "pdf",
+      "pred": "pdf",
+      "ok": true,
+      "retrieval_ms": 119.40304201561958,
+      "model_ms": 2085.0312910042703,
+      "matches": [
+        "pdf",
+        "skill-router",
+        "gifgrep"
+      ],
+      "raw": {
+        "skill": "pdf",
+        "confidence": 1.0,
+        "reason": "The user wants to read a PDF and extract tables, which matches the capabilities of the 'pdf' skill."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "hybrid_top3",
+      "query": "Merge these PDF files, rotate page 2, then OCR the scan",
+      "gold": "pdf",
+      "pred": "pdf",
+      "ok": true,
+      "retrieval_ms": 113.99762498331256,
+      "model_ms": 1804.4612089870498,
+      "matches": [
+        "pdf",
+        "nano-pdf",
+        "browser-automation"
+      ],
+      "raw": {
+        "skill": "pdf",
+        "confidence": 1.0,
+        "reason": "Matches request to merge PDFs, rotate pages, and OCR."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "hybrid_top3",
+      "query": "Send this update to the Discord channel",
+      "gold": "discord",
+      "pred": "discord",
+      "ok": true,
+      "retrieval_ms": 123.74945799820125,
+      "model_ms": 1777.8358749928884,
+      "matches": [
+        "discord",
+        "imsg",
+        "bluebubbles"
+      ],
+      "raw": {
+        "skill": "discord",
+        "confidence": 1.0,
+        "reason": "Recommended action is 'read installed skill' and matches the request context."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "hybrid_top3",
+      "query": "React to that Discord message with a checkmark",
+      "gold": "discord",
+      "pred": "discord",
+      "ok": true,
+      "retrieval_ms": 110.5031670012977,
+      "model_ms": 1796.4066669810563,
+      "matches": [
+        "discord",
+        "slack",
+        "bluebubbles"
+      ],
+      "raw": {
+        "skill": "discord",
+        "confidence": 1.0,
+        "reason": "Recommended action is 'read installed skill' and the skill matches the request context."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "hybrid_top3",
+      "query": "Search my old session logs for the Gemini failure",
+      "gold": "session-logs",
+      "pred": "session-logs",
+      "ok": true,
+      "retrieval_ms": 115.3022090147715,
+      "model_ms": 1804.7340839984827,
+      "matches": [
+        "session-logs",
+        "1password",
+        "gemini"
+      ],
+      "raw": {
+        "skill": "session-logs",
+        "confidence": 1.0,
+        "reason": "Recommended action is 'read installed skill' and matches the request context."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "hybrid_top3",
+      "query": "Find what we said in a previous conversation",
+      "gold": "session-logs",
+      "pred": "session-logs",
+      "ok": true,
+      "retrieval_ms": 114.05708300299011,
+      "model_ms": 1928.988625004422,
+      "matches": [
+        "session-logs",
+        "find-skills",
+        "imsg"
+      ],
+      "raw": {
+        "skill": "session-logs",
+        "confidence": 1.0,
+        "reason": "Recommended action is 'read installed skill' and matches the request to find previous conversation content."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "hybrid_top3",
+      "query": "Save this architecture decision into long-term memory",
+      "gold": "mempalace-openclaw",
+      "pred": "mempalace-openclaw",
+      "ok": true,
+      "retrieval_ms": 97.58020800654776,
+      "model_ms": 2365.9432500135154,
+      "matches": [
+        "mempalace-openclaw",
+        "canvas",
+        "skill-router"
+      ],
+      "raw": {
+        "skill": "mempalace-openclaw",
+        "confidence": 1.0,
+        "reason": "Recommended action is 'read installed skill' and the skill's description mentions archiving AI conversations, which aligns with saving information to long-term memory."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "hybrid_top3",
+      "query": "Search archived AI conversations for skill retrieval",
+      "gold": "mempalace-openclaw",
+      "pred": "mempalace-openclaw",
+      "ok": true,
+      "retrieval_ms": 112.55362498923205,
+      "model_ms": 2122.025999997277,
+      "matches": [
+        "mempalace-openclaw",
+        "skill-router",
+        "session-logs"
+      ],
+      "raw": {
+        "skill": "mempalace-openclaw",
+        "confidence": 1.0,
+        "reason": "Recommended action is 'read installed skill' and matches the request for searching archived AI conversations."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "hybrid_top3",
+      "query": "Put this report in my Obsidian Mono vault",
+      "gold": "obsidian",
+      "pred": "obsidian",
+      "ok": true,
+      "retrieval_ms": 112.18420797376893,
+      "model_ms": 1749.79645802523,
+      "matches": [
+        "obsidian",
+        "obsidian",
+        "trello"
+      ],
+      "raw": {
+        "skill": "obsidian",
+        "confidence": 1.0,
+        "reason": "Recommended action is 'read installed skill' and matches the request context."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "hybrid_top3",
+      "query": "Search my Obsidian notes for BM25",
+      "gold": "obsidian",
+      "pred": "obsidian",
+      "ok": true,
+      "retrieval_ms": 149.6331249945797,
+      "model_ms": 1724.7166250017472,
+      "matches": [
+        "obsidian",
+        "obsidian",
+        "bear-notes"
+      ],
+      "raw": {
+        "skill": "obsidian",
+        "confidence": 1.0,
+        "reason": "Recommended action is 'read installed skill' and matches the query context."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "hybrid_top3",
+      "query": "Check whether it will rain in Berlin today",
+      "gold": "weather",
+      "pred": "weather",
+      "ok": true,
+      "retrieval_ms": 115.60783299501054,
+      "model_ms": 1805.4303329845425,
+      "matches": [
+        "weather",
+        "apple-reminders",
+        "xurl"
+      ],
+      "raw": {
+        "skill": "weather",
+        "confidence": 1.0,
+        "reason": "Recommended action is 'read installed skill' and matches the request for weather information."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "hybrid_top3",
+      "query": "What's the forecast for my trip tomorrow?",
+      "gold": "weather",
+      "pred": "weather",
+      "ok": true,
+      "retrieval_ms": 114.45008401642554,
+      "model_ms": 1771.878250001464,
+      "matches": [
+        "weather",
+        "apple-reminders",
+        "blogwatcher"
+      ],
+      "raw": {
+        "skill": "weather",
+        "confidence": 1.0,
+        "reason": "Recommended action is 'read installed skill' and matches the request for a forecast."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "hybrid_top3",
+      "query": "Use gh to inspect CI logs for the PR",
+      "gold": "github",
+      "pred": "github",
+      "ok": true,
+      "retrieval_ms": 112.52466597943567,
+      "model_ms": 1769.7445829981007,
+      "matches": [
+        "github",
+        "gh-issues",
+        "session-logs"
+      ],
+      "raw": {
+        "skill": "github",
+        "confidence": 1.0,
+        "reason": "Recommended action matches the request to use 'gh' for inspecting logs."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "hybrid_top3",
+      "query": "Open a GitHub issue and watch reviews",
+      "gold": "gh-issues",
+      "pred": "gh-issues",
+      "ok": true,
+      "retrieval_ms": 111.70562499319203,
+      "model_ms": 1738.2598749827594,
+      "matches": [
+        "gh-issues",
+        "github",
+        "camsnap"
+      ],
+      "raw": {
+        "skill": "gh-issues",
+        "confidence": 1.0,
+        "reason": "Matches request to open GitHub issues and watch reviews."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "hybrid_top3",
+      "query": "Create or improve an AgentSkill for this workflow",
+      "gold": "skill-creator",
+      "pred": "skill-creator",
+      "ok": true,
+      "retrieval_ms": 116.25062499660999,
+      "model_ms": 2066.37350001256,
+      "matches": [
+        "skill-creator",
+        "find-skills",
+        "apple-reminders"
+      ],
+      "raw": {
+        "skill": "skill-creator",
+        "confidence": 1.0,
+        "reason": "Recommended action is 'read installed skill' and the skill name matches the request to create/improve an AgentSkill."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "hybrid_top3",
+      "query": "Remote-control the tmux pane and scrape the CLI output",
+      "gold": "tmux",
+      "pred": "tmux",
+      "ok": true,
+      "retrieval_ms": 113.83529100567102,
+      "model_ms": 1749.2390419938602,
+      "matches": [
+        "tmux",
+        "1password",
+        "mcporter"
+      ],
+      "raw": {
+        "skill": "tmux",
+        "confidence": 1.0,
+        "reason": "Matches request for remote-control tmux sessions and scraping CLI output."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "hybrid_top3",
+      "query": "Extract frames from this mp4 video",
+      "gold": "video-frames",
+      "pred": "video-frames",
+      "ok": true,
+      "retrieval_ms": 112.73575000814162,
+      "model_ms": 1708.8752080162521,
+      "matches": [
+        "video-frames",
+        "gifgrep",
+        "camsnap"
+      ],
+      "raw": {
+        "skill": "video-frames",
+        "confidence": 1.0,
+        "reason": "Matches request to extract frames from a video."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "hybrid_top3",
+      "query": "Transcribe this local audio file without an API key",
+      "gold": "openai-whisper",
+      "pred": "openai-whisper",
+      "ok": true,
+      "retrieval_ms": 111.95420901640318,
+      "model_ms": 1871.4030419941992,
+      "matches": [
+        "openai-whisper-api",
+        "openai-whisper",
+        "summarize"
+      ],
+      "raw": {
+        "skill": "openai-whisper",
+        "confidence": 1.0,
+        "reason": "Matches request for local speech-to-text without an API key."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "hybrid_top3",
+      "query": "Find an installable skill for Kubernetes deployment",
+      "gold": "find-skills",
+      "pred": "find-skills",
+      "ok": true,
+      "retrieval_ms": 114.02645902126096,
+      "model_ms": 2018.6645409849007,
+      "matches": [
+        "find-skills",
+        "skill-router",
+        "skill-creator"
+      ],
+      "raw": {
+        "skill": "find-skills",
+        "confidence": 1.0,
+        "reason": "Recommended action is 'read installed skill' and the skill name is relevant to finding skills."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "hybrid_top3",
+      "query": "Search ClawHub for a memory retrieval skill",
+      "gold": "clawhub",
+      "pred": "clawhub",
+      "ok": true,
+      "retrieval_ms": 112.4892079969868,
+      "model_ms": 2017.9119579843245,
+      "matches": [
+        "clawhub",
+        "skill-router",
+        "mempalace-openclaw"
+      ],
+      "raw": {
+        "skill": "clawhub",
+        "confidence": 1.0,
+        "reason": "Recommended action is 'read installed skill' and matches the request for searching ClawHub."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "hybrid_top3",
+      "query": "What is the capital of France?",
+      "gold": null,
+      "pred": null,
+      "ok": true,
+      "retrieval_ms": 113.6069159838371,
+      "model_ms": 1658.452582982136,
+      "matches": [
+        "skill-creator",
+        "node-connect",
+        "summarize"
+      ],
+      "raw": {
+        "skill": "NONE",
+        "confidence": 0.0,
+        "reason": "No installed skills match the request."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "hybrid_top3",
+      "query": "Tell me a joke about shiba inu dogs",
+      "gold": null,
+      "pred": null,
+      "ok": true,
+      "retrieval_ms": 113.5931670141872,
+      "model_ms": 1725.3318750008475,
+      "matches": [
+        "gh-issues",
+        "apple-reminders",
+        "find-skills"
+      ],
+      "raw": {
+        "skill": "NONE",
+        "confidence": 0.0,
+        "reason": "No installed skills match the request."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "hybrid_top3",
+      "query": "What is two plus two?",
+      "gold": null,
+      "pred": null,
+      "ok": true,
+      "retrieval_ms": 118.27224999433383,
+      "model_ms": 1622.0730420027394,
+      "matches": [
+        "gog",
+        "notion",
+        "video-frames"
+      ],
+      "raw": {
+        "skill": "NONE",
+        "confidence": 0.0,
+        "reason": "No installed skills match the request."
+      }
+    },
+    {
+      "model": "gemma4:e2b",
+      "mode": "hybrid_top3",
+      "query": "Summarize this sentence in fewer words",
+      "gold": null,
+      "pred": "summarize",
+      "ok": false,
+      "retrieval_ms": 115.19495799439028,
+      "model_ms": 1850.0623329891823,
+      "matches": [
+        "summarize",
+        "oracle",
+        "model-usage"
+      ],
+      "raw": {
+        "skill": "summarize",
+        "confidence": 1.0,
+        "reason": "Recommended action is 'read installed skill' and matches the request to summarize."
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "manifest",
+      "query": "Read this PDF and extract all tables",
+      "gold": "pdf",
+      "pred": "pdf",
+      "ok": true,
+      "retrieval_ms": 0,
+      "model_ms": 13763.398582988884,
+      "matches": [],
+      "raw": {
+        "skill": "pdf",
+        "confidence": 0.8,
+        "reason": "PDF parsing"
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "manifest",
+      "query": "Merge these PDF files, rotate page 2, then OCR the scan",
+      "gold": "pdf",
+      "pred": "pdf",
+      "ok": true,
+      "retrieval_ms": 0,
+      "model_ms": 1467.9304590099491,
+      "matches": [],
+      "raw": {
+        "skill": "pdf",
+        "confidence": 1,
+        "reason": "Merged PDF files, rotated page 2, then OCR the scan"
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "manifest",
+      "query": "Send this update to the Discord channel",
+      "gold": "discord",
+      "pred": "wacli",
+      "ok": false,
+      "retrieval_ms": 0,
+      "model_ms": 1282.4226670200005,
+      "matches": [],
+      "raw": {
+        "skill": "wacli",
+        "confidence": 1,
+        "reason": "Send third-party WhatsApp messages or sync/search WhatsApp history via wacli"
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "manifest",
+      "query": "React to that Discord message with a checkmark",
+      "gold": "discord",
+      "pred": "discord",
+      "ok": true,
+      "retrieval_ms": 0,
+      "model_ms": 1002.0854170143139,
+      "matches": [],
+      "raw": {
+        "skill": "discord",
+        "confidence": 1,
+        "reason": "message"
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "manifest",
+      "query": "Search my old session logs for the Gemini failure",
+      "gold": "session-logs",
+      "pred": "session-logs",
+      "ok": true,
+      "retrieval_ms": 0,
+      "model_ms": 1066.8470410164446,
+      "matches": [],
+      "raw": {
+        "skill": "session-logs",
+        "confidence": 1,
+        "reason": "Found"
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "manifest",
+      "query": "Find what we said in a previous conversation",
+      "gold": "session-logs",
+      "pred": "session-logs",
+      "ok": true,
+      "retrieval_ms": 0,
+      "model_ms": 1238.5597499960568,
+      "matches": [],
+      "raw": {
+        "skill": "session-logs",
+        "confidence": 0.5,
+        "reason": "Search and analyze your own session logs"
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "manifest",
+      "query": "Save this architecture decision into long-term memory",
+      "gold": "mempalace-openclaw",
+      "pred": "find-skills",
+      "ok": false,
+      "retrieval_ms": 0,
+      "model_ms": 1212.7523329982068,
+      "matches": [],
+      "raw": {
+        "skill": "find-skills",
+        "confidence": 0.5,
+        "reason": "User requested to discover and install agent skills"
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "manifest",
+      "query": "Search archived AI conversations for skill retrieval",
+      "gold": "mempalace-openclaw",
+      "pred": "mempalace-openclaw",
+      "ok": true,
+      "retrieval_ms": 0,
+      "model_ms": 1202.9576250060927,
+      "matches": [],
+      "raw": {
+        "skill": "mempalace-openclaw",
+        "confidence": 1,
+        "reason": "Skill found"
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "manifest",
+      "query": "Put this report in my Obsidian Mono vault",
+      "gold": "obsidian",
+      "pred": "obsidian-cli",
+      "ok": false,
+      "retrieval_ms": 0,
+      "model_ms": 1174.9051660008263,
+      "matches": [],
+      "raw": {
+        "skill": "obsidian-cli",
+        "confidence": 1,
+        "reason": "Create and manage Obsidian vaults"
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "manifest",
+      "query": "Search my Obsidian notes for BM25",
+      "gold": "obsidian",
+      "pred": "obsidian-cli",
+      "ok": false,
+      "retrieval_ms": 0,
+      "model_ms": 1337.189958023373,
+      "matches": [],
+      "raw": {
+        "skill": "obsidian-cli",
+        "confidence": 0.5,
+        "reason": "Executing command: /search BM25"
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "manifest",
+      "query": "Check whether it will rain in Berlin today",
+      "gold": "weather",
+      "pred": "weather",
+      "ok": true,
+      "retrieval_ms": 0,
+      "model_ms": 1126.7627079796512,
+      "matches": [],
+      "raw": {
+        "skill": "weather",
+        "confidence": 0.9,
+        "reason": "Weather API query"
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "manifest",
+      "query": "What's the forecast for my trip tomorrow?",
+      "gold": "weather",
+      "pred": "weather",
+      "ok": true,
+      "retrieval_ms": 0,
+      "model_ms": 1029.97662499547,
+      "matches": [],
+      "raw": {
+        "skill": "weather",
+        "confidence": 1,
+        "reason": "weather query"
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "manifest",
+      "query": "Use gh to inspect CI logs for the PR",
+      "gold": "github",
+      "pred": "github",
+      "ok": true,
+      "retrieval_ms": 0,
+      "model_ms": 902.2051670181099,
+      "matches": [],
+      "raw": {
+        "skill": "github",
+        "confidence": 1,
+        "reason": "CI logs inspection"
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "manifest",
+      "query": "Open a GitHub issue and watch reviews",
+      "gold": "gh-issues",
+      "pred": "gh-issues",
+      "ok": true,
+      "retrieval_ms": 0,
+      "model_ms": 1102.0003750163596,
+      "matches": [],
+      "raw": {
+        "skill": "gh-issues",
+        "confidence": 1,
+        "reason": "Watch reviews"
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "manifest",
+      "query": "Create or improve an AgentSkill for this workflow",
+      "gold": "skill-creator",
+      "pred": "coding-agent",
+      "ok": false,
+      "retrieval_ms": 0,
+      "model_ms": 1652.4626669997815,
+      "matches": [],
+      "raw": {
+        "skill": "coding-agent",
+        "confidence": 0.8,
+        "reason": "Delegate coding tasks to Codex, Claude Code, OpenCode, or Pi agents"
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "manifest",
+      "query": "Remote-control the tmux pane and scrape the CLI output",
+      "gold": "tmux",
+      "pred": "tmux",
+      "ok": true,
+      "retrieval_ms": 0,
+      "model_ms": 1330.3632499882951,
+      "matches": [],
+      "raw": {
+        "skill": "tmux",
+        "confidence": 1,
+        "reason": "Remote-control tmux sessions for interactive CLIs"
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "manifest",
+      "query": "Extract frames from this mp4 video",
+      "gold": "video-frames",
+      "pred": "video-frames",
+      "ok": true,
+      "retrieval_ms": 0,
+      "model_ms": 1176.361083984375,
+      "matches": [],
+      "raw": {
+        "skill": "video-frames",
+        "confidence": 1,
+        "reason": "Extract frames from video"
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "manifest",
+      "query": "Transcribe this local audio file without an API key",
+      "gold": "openai-whisper",
+      "pred": "openai-whisper",
+      "ok": true,
+      "retrieval_ms": 0,
+      "model_ms": 1412.9053749784362,
+      "matches": [],
+      "raw": {
+        "skill": "openai-whisper",
+        "confidence": 0.999,
+        "reason": "Local speech-to-text with the Whisper CLI"
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "manifest",
+      "query": "Find an installable skill for Kubernetes deployment",
+      "gold": "find-skills",
+      "pred": "kubernetes-deploy",
+      "ok": false,
+      "retrieval_ms": 0,
+      "model_ms": 1373.9804170036223,
+      "matches": [],
+      "raw": {
+        "skill": "kubernetes-deploy",
+        "confidence": 0.8,
+        "reason": "Found in the OpenClaw registry"
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "manifest",
+      "query": "Search ClawHub for a memory retrieval skill",
+      "gold": "clawhub",
+      "pred": "mempalace-openclaw",
+      "ok": false,
+      "retrieval_ms": 0,
+      "model_ms": 1114.7906669939402,
+      "matches": [],
+      "raw": {
+        "skill": "mempalace-openclaw",
+        "confidence": 1,
+        "reason": "Found in search results"
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "manifest",
+      "query": "What is the capital of France?",
+      "gold": null,
+      "pred": "gog",
+      "ok": false,
+      "retrieval_ms": 0,
+      "model_ms": 1208.7477080058306,
+      "matches": [],
+      "raw": {
+        "skill": "gog",
+        "confidence": 0.5,
+        "reason": "Gmail search for 'capital of France'"
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "manifest",
+      "query": "Tell me a joke about shiba inu dogs",
+      "gold": null,
+      "pred": "summarize",
+      "ok": false,
+      "retrieval_ms": 0,
+      "model_ms": 1200.8807500242256,
+      "matches": [],
+      "raw": {
+        "skill": "summarize",
+        "confidence": 0.8,
+        "reason": "can summarize text"
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "manifest",
+      "query": "What is two plus two?",
+      "gold": null,
+      "pred": "summarize",
+      "ok": false,
+      "retrieval_ms": 0,
+      "model_ms": 1042.8200419992208,
+      "matches": [],
+      "raw": {
+        "skill": "summarize",
+        "confidence": 1,
+        "reason": "Summarizes text input"
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "manifest",
+      "query": "Summarize this sentence in fewer words",
+      "gold": null,
+      "pred": "summarize",
+      "ok": false,
+      "retrieval_ms": 0,
+      "model_ms": 1198.5060420120135,
+      "matches": [],
+      "raw": {
+        "skill": "summarize",
+        "confidence": 0.9,
+        "reason": "text summarization"
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "bm25_top3",
+      "query": "Read this PDF and extract all tables",
+      "gold": "pdf",
+      "pred": "pdf",
+      "ok": true,
+      "retrieval_ms": 94.7735839872621,
+      "model_ms": 2700.192332995357,
+      "matches": [
+        "pdf",
+        "skill-router",
+        "nano-pdf"
+      ],
+      "raw": {
+        "skill": "pdf",
+        "confidence": 0.75,
+        "reason": "Matched query terms/semantics against indexed name, description, and SKILL.md text."
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "bm25_top3",
+      "query": "Merge these PDF files, rotate page 2, then OCR the scan",
+      "gold": "pdf",
+      "pred": "pdf",
+      "ok": true,
+      "retrieval_ms": 113.80533399642445,
+      "model_ms": 1924.588791996939,
+      "matches": [
+        "pdf",
+        "nano-pdf",
+        "github"
+      ],
+      "raw": {
+        "skill": "pdf",
+        "confidence": 0.75,
+        "reason": "read installed skill"
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "bm25_top3",
+      "query": "Send this update to the Discord channel",
+      "gold": "discord",
+      "pred": "discord",
+      "ok": true,
+      "retrieval_ms": 84.2512090166565,
+      "model_ms": 2333.114957989892,
+      "matches": [
+        "discord",
+        "imsg",
+        "bluebubbles"
+      ],
+      "raw": {
+        "skill": "discord",
+        "confidence": 0.75,
+        "reason": "Matched query terms/semantics against indexed name, description, and SKILL.md text."
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "bm25_top3",
+      "query": "React to that Discord message with a checkmark",
+      "gold": "discord",
+      "pred": "discord",
+      "ok": true,
+      "retrieval_ms": 83.82349999737926,
+      "model_ms": 2331.9055829779245,
+      "matches": [
+        "discord",
+        "bluebubbles",
+        "slack"
+      ],
+      "raw": {
+        "skill": "discord",
+        "confidence": 0.75,
+        "reason": "Matched query terms/semantics against indexed name, description, and SKILL.md text."
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "bm25_top3",
+      "query": "Search my old session logs for the Gemini failure",
+      "gold": "session-logs",
+      "pred": "session-logs",
+      "ok": true,
+      "retrieval_ms": 82.3282079945784,
+      "model_ms": 2448.9581660018303,
+      "matches": [
+        "1password",
+        "session-logs",
+        "gemini"
+      ],
+      "raw": {
+        "skill": "session-logs",
+        "confidence": 0.693291,
+        "reason": "Matched query terms/semantics against indexed name, description, and SKILL.md text."
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "bm25_top3",
+      "query": "Find what we said in a previous conversation",
+      "gold": "session-logs",
+      "pred": "session-logs",
+      "ok": true,
+      "retrieval_ms": 84.1265830094926,
+      "model_ms": 2530.0710420124233,
+      "matches": [
+        "session-logs",
+        "find-skills",
+        "imsg"
+      ],
+      "raw": {
+        "skill": "session-logs",
+        "confidence": 0.75,
+        "reason": "Matched query terms/semantics against indexed name, description, and SKILL.md text."
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "bm25_top3",
+      "query": "Save this architecture decision into long-term memory",
+      "gold": "mempalace-openclaw",
+      "pred": "mempalace-openclaw",
+      "ok": true,
+      "retrieval_ms": 83.99516699137166,
+      "model_ms": 2772.6294589811005,
+      "matches": [
+        "mempalace-openclaw",
+        "canvas",
+        "skill-router"
+      ],
+      "raw": {
+        "skill": "mempalace-openclaw",
+        "confidence": 0.75,
+        "reason": "Matched query terms/semantics against indexed name, description, and SKILL.md text."
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "bm25_top3",
+      "query": "Search archived AI conversations for skill retrieval",
+      "gold": "mempalace-openclaw",
+      "pred": "mempalace-openclaw",
+      "ok": true,
+      "retrieval_ms": 84.50912500848062,
+      "model_ms": 2711.931292025838,
+      "matches": [
+        "mempalace-openclaw",
+        "skill-router",
+        "session-logs"
+      ],
+      "raw": {
+        "skill": "mempalace-openclaw",
+        "confidence": 0.75,
+        "reason": "Matched query terms/semantics against indexed name, description, and SKILL.md text."
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "bm25_top3",
+      "query": "Put this report in my Obsidian Mono vault",
+      "gold": "obsidian",
+      "pred": "obsidian",
+      "ok": true,
+      "retrieval_ms": 85.66187499673106,
+      "model_ms": 2367.4324580060784,
+      "matches": [
+        "obsidian",
+        "obsidian",
+        "sag"
+      ],
+      "raw": {
+        "skill": "obsidian",
+        "confidence": 0.75,
+        "reason": "Matched query terms/semantics against indexed name, description, and SKILL.md text."
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "bm25_top3",
+      "query": "Search my Obsidian notes for BM25",
+      "gold": "obsidian",
+      "pred": "obsidian",
+      "ok": true,
+      "retrieval_ms": 83.81770801497623,
+      "model_ms": 2457.153458992252,
+      "matches": [
+        "obsidian",
+        "obsidian",
+        "skill-router"
+      ],
+      "raw": {
+        "skill": "obsidian",
+        "confidence": 0.75,
+        "reason": "Matched query terms/semantics against indexed name, description, and SKILL.md text."
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "bm25_top3",
+      "query": "Check whether it will rain in Berlin today",
+      "gold": "weather",
+      "pred": "weather",
+      "ok": true,
+      "retrieval_ms": 87.05008399556391,
+      "model_ms": 2415.706792002311,
+      "matches": [
+        "weather",
+        "apple-reminders",
+        "xurl"
+      ],
+      "raw": {
+        "skill": "weather",
+        "confidence": 0.75,
+        "reason": "Matched query terms/semantics against indexed name, description, and SKILL.md text."
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "bm25_top3",
+      "query": "What's the forecast for my trip tomorrow?",
+      "gold": "weather",
+      "pred": "weather",
+      "ok": true,
+      "retrieval_ms": 83.5813750163652,
+      "model_ms": 2288.4541660023388,
+      "matches": [
+        "weather",
+        "apple-reminders",
+        "blogwatcher"
+      ],
+      "raw": {
+        "skill": "weather",
+        "confidence": 0.75,
+        "reason": "Matched query terms/semantics against indexed name, description, and SKILL.md text."
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "bm25_top3",
+      "query": "Use gh to inspect CI logs for the PR",
+      "gold": "github",
+      "pred": "github",
+      "ok": true,
+      "retrieval_ms": 86.40125000965782,
+      "model_ms": 2426.5514590078965,
+      "matches": [
+        "github",
+        "gh-issues",
+        "mcporter"
+      ],
+      "raw": {
+        "skill": "github",
+        "confidence": 0.75,
+        "reason": "Matched query terms/semantics against indexed name, description, and SKILL.md text."
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "bm25_top3",
+      "query": "Open a GitHub issue and watch reviews",
+      "gold": "gh-issues",
+      "pred": "github",
+      "ok": false,
+      "retrieval_ms": 85.65900000394322,
+      "model_ms": 1977.8811249998398,
+      "matches": [
+        "gh-issues",
+        "github",
+        "find-skills"
+      ],
+      "raw": {
+        "skill": "github",
+        "confidence": 0.691152,
+        "reason": "read installed skill"
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "bm25_top3",
+      "query": "Create or improve an AgentSkill for this workflow",
+      "gold": "skill-creator",
+      "pred": "skill-creator",
+      "ok": true,
+      "retrieval_ms": 86.94320800714195,
+      "model_ms": 2569.248666986823,
+      "matches": [
+        "skill-creator",
+        "find-skills",
+        "apple-reminders"
+      ],
+      "raw": {
+        "skill": "skill-creator",
+        "confidence": 0.75,
+        "reason": "Matched query terms/semantics against indexed name, description, and SKILL.md text."
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "bm25_top3",
+      "query": "Remote-control the tmux pane and scrape the CLI output",
+      "gold": "tmux",
+      "pred": "tmux",
+      "ok": true,
+      "retrieval_ms": 85.71737501188181,
+      "model_ms": 2464.7573750116862,
+      "matches": [
+        "tmux",
+        "1password",
+        "mcporter"
+      ],
+      "raw": {
+        "skill": "tmux",
+        "confidence": 0.75,
+        "reason": "Matched query terms/semantics against indexed name, description, and SKILL.md text."
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "bm25_top3",
+      "query": "Extract frames from this mp4 video",
+      "gold": "video-frames",
+      "pred": "video-frames",
+      "ok": true,
+      "retrieval_ms": 84.90395799162798,
+      "model_ms": 2615.0778330047615,
+      "matches": [
+        "video-frames",
+        "gifgrep",
+        "pdf"
+      ],
+      "raw": {
+        "skill": "video-frames",
+        "confidence": 1.0,
+        "reason": "Matched query terms/semantics against indexed name, description, and SKILL.md text."
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "bm25_top3",
+      "query": "Transcribe this local audio file without an API key",
+      "gold": "openai-whisper",
+      "pred": "openai-whisper",
+      "ok": true,
+      "retrieval_ms": 84.22887499909848,
+      "model_ms": 2146.645125001669,
+      "matches": [
+        "openai-whisper-api",
+        "openai-whisper",
+        "summarize"
+      ],
+      "raw": {
+        "skill": "openai-whisper",
+        "confidence": 0.566542,
+        "reason": "read installed skill"
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "bm25_top3",
+      "query": "Find an installable skill for Kubernetes deployment",
+      "gold": "find-skills",
+      "pred": "find-skills",
+      "ok": true,
+      "retrieval_ms": 89.95749999303371,
+      "model_ms": 2623.2404169859365,
+      "matches": [
+        "find-skills",
+        "skill-router",
+        "canvas"
+      ],
+      "raw": {
+        "skill": "find-skills",
+        "confidence": 0.75,
+        "reason": "Matched query terms/semantics against indexed name, description, and SKILL.md text."
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "bm25_top3",
+      "query": "Search ClawHub for a memory retrieval skill",
+      "gold": "clawhub",
+      "pred": "clawhub",
+      "ok": true,
+      "retrieval_ms": 83.91333298641257,
+      "model_ms": 2685.4625409760047,
+      "matches": [
+        "clawhub",
+        "skill-router",
+        "mempalace-openclaw"
+      ],
+      "raw": {
+        "skill": "clawhub",
+        "confidence": 0.75,
+        "reason": "Matched query terms/semantics against indexed name, description, and SKILL.md text."
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "bm25_top3",
+      "query": "What is the capital of France?",
+      "gold": null,
+      "pred": "summarize",
+      "ok": false,
+      "retrieval_ms": 84.86100001027808,
+      "model_ms": 2534.106958017219,
+      "matches": [
+        "skill-creator",
+        "summarize",
+        "obsidian"
+      ],
+      "raw": {
+        "skill": "summarize",
+        "confidence": 0.635044,
+        "reason": "Matched query terms/semantics against indexed name, description, and SKILL.md text."
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "bm25_top3",
+      "query": "Tell me a joke about shiba inu dogs",
+      "gold": null,
+      "pred": "gh-issues",
+      "ok": false,
+      "retrieval_ms": 85.73745802277699,
+      "model_ms": 1794.5086250256281,
+      "matches": [
+        "gh-issues",
+        "apple-reminders",
+        "summarize"
+      ],
+      "raw": {
+        "skill": "gh-issues",
+        "confidence": 0,
+        "reason": ""
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "bm25_top3",
+      "query": "What is two plus two?",
+      "gold": null,
+      "pred": "gog",
+      "ok": false,
+      "retrieval_ms": 86.01966698188335,
+      "model_ms": 2386.6955840203445,
+      "matches": [
+        "gog",
+        "notion",
+        "video-frames"
+      ],
+      "raw": {
+        "skill": "gog",
+        "confidence": 0.75,
+        "reason": "Matched query terms/semantics against indexed name, description, and SKILL.md text."
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "bm25_top3",
+      "query": "Summarize this sentence in fewer words",
+      "gold": null,
+      "pred": "summarize",
+      "ok": false,
+      "retrieval_ms": 84.25391701166518,
+      "model_ms": 2529.3333750159945,
+      "matches": [
+        "summarize",
+        "oracle",
+        "model-usage"
+      ],
+      "raw": {
+        "skill": "summarize",
+        "confidence": 0.75,
+        "reason": "Matched query terms/semantics against indexed name, description, and SKILL.md text."
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "hybrid_top3",
+      "query": "Read this PDF and extract all tables",
+      "gold": "pdf",
+      "pred": "pdf",
+      "ok": true,
+      "retrieval_ms": 131.27404198166914,
+      "model_ms": 2615.472374978708,
+      "matches": [
+        "pdf",
+        "skill-router",
+        "gifgrep"
+      ],
+      "raw": {
+        "skill": "pdf",
+        "confidence": 1.0,
+        "reason": "Matched query terms/semantics against indexed name, description, and SKILL.md text."
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "hybrid_top3",
+      "query": "Merge these PDF files, rotate page 2, then OCR the scan",
+      "gold": "pdf",
+      "pred": "nano-pdf",
+      "ok": false,
+      "retrieval_ms": 127.11041697184555,
+      "model_ms": 2020.5470829969272,
+      "matches": [
+        "pdf",
+        "nano-pdf",
+        "browser-automation"
+      ],
+      "raw": {
+        "skill": "nano-pdf",
+        "confidence": 0.352169,
+        "reason": "read installed skill"
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "hybrid_top3",
+      "query": "Send this update to the Discord channel",
+      "gold": "discord",
+      "pred": "discord",
+      "ok": true,
+      "retrieval_ms": 122.43583297822624,
+      "model_ms": 1972.382000007201,
+      "matches": [
+        "discord",
+        "imsg",
+        "bluebubbles"
+      ],
+      "raw": {
+        "skill": "discord",
+        "confidence": 0.907991,
+        "reason": "read installed skill"
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "hybrid_top3",
+      "query": "React to that Discord message with a checkmark",
+      "gold": "discord",
+      "pred": "discord",
+      "ok": true,
+      "retrieval_ms": 95.31274999608286,
+      "model_ms": 2391.388582997024,
+      "matches": [
+        "discord",
+        "slack",
+        "bluebubbles"
+      ],
+      "raw": {
+        "skill": "discord",
+        "confidence": 0.798422,
+        "reason": "Matched query terms/semantics against indexed name, description, and SKILL.md text."
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "hybrid_top3",
+      "query": "Search my old session logs for the Gemini failure",
+      "gold": "session-logs",
+      "pred": "session-logs",
+      "ok": true,
+      "retrieval_ms": 126.15862500388175,
+      "model_ms": 2623.0910409940407,
+      "matches": [
+        "session-logs",
+        "1password",
+        "gemini"
+      ],
+      "raw": {
+        "skill": "session-logs",
+        "confidence": 0.943291,
+        "reason": "Matched query terms/semantics against indexed name, description, and SKILL.md text."
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "hybrid_top3",
+      "query": "Find what we said in a previous conversation",
+      "gold": "session-logs",
+      "pred": "session-logs",
+      "ok": true,
+      "retrieval_ms": 143.22295799502172,
+      "model_ms": 2485.4017079924233,
+      "matches": [
+        "session-logs",
+        "find-skills",
+        "imsg"
+      ],
+      "raw": {
+        "skill": "session-logs",
+        "confidence": 1.0,
+        "reason": "Matched query terms/semantics against indexed name, description, and SKILL.md text."
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "hybrid_top3",
+      "query": "Save this architecture decision into long-term memory",
+      "gold": "mempalace-openclaw",
+      "pred": "mempalace-openclaw",
+      "ok": true,
+      "retrieval_ms": 124.84599999152124,
+      "model_ms": 2777.9237079957966,
+      "matches": [
+        "mempalace-openclaw",
+        "canvas",
+        "skill-router"
+      ],
+      "raw": {
+        "skill": "mempalace-openclaw",
+        "confidence": 1.0,
+        "reason": "Matched query terms/semantics against indexed name, description, and SKILL.md text."
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "hybrid_top3",
+      "query": "Search archived AI conversations for skill retrieval",
+      "gold": "mempalace-openclaw",
+      "pred": "mempalace-openclaw",
+      "ok": true,
+      "retrieval_ms": 124.7852919914294,
+      "model_ms": 2716.9936659920495,
+      "matches": [
+        "mempalace-openclaw",
+        "skill-router",
+        "session-logs"
+      ],
+      "raw": {
+        "skill": "mempalace-openclaw",
+        "confidence": 1.0,
+        "reason": "Matched query terms/semantics against indexed name, description, and SKILL.md text."
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "hybrid_top3",
+      "query": "Put this report in my Obsidian Mono vault",
+      "gold": "obsidian",
+      "pred": "obsidian",
+      "ok": true,
+      "retrieval_ms": 139.5558750082273,
+      "model_ms": 2422.0940000086557,
+      "matches": [
+        "obsidian",
+        "obsidian",
+        "trello"
+      ],
+      "raw": {
+        "skill": "obsidian",
+        "confidence": 1.0,
+        "reason": "Matched query terms/semantics against indexed name, description, and SKILL.md text."
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "hybrid_top3",
+      "query": "Search my Obsidian notes for BM25",
+      "gold": "obsidian",
+      "pred": "obsidian",
+      "ok": true,
+      "retrieval_ms": 135.09287498891354,
+      "model_ms": 2448.4874159970786,
+      "matches": [
+        "obsidian",
+        "obsidian",
+        "bear-notes"
+      ],
+      "raw": {
+        "skill": "obsidian",
+        "confidence": 0.878907,
+        "reason": "Matched query terms/semantics against indexed name, description, and SKILL.md text."
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "hybrid_top3",
+      "query": "Check whether it will rain in Berlin today",
+      "gold": "weather",
+      "pred": "weather",
+      "ok": true,
+      "retrieval_ms": 122.39045900059864,
+      "model_ms": 1945.0704579940066,
+      "matches": [
+        "weather",
+        "apple-reminders",
+        "xurl"
+      ],
+      "raw": {
+        "skill": "weather",
+        "confidence": 0.0,
+        "reason": "No relevant skills found."
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "hybrid_top3",
+      "query": "What's the forecast for my trip tomorrow?",
+      "gold": "weather",
+      "pred": "weather",
+      "ok": true,
+      "retrieval_ms": 133.07812498533167,
+      "model_ms": 2347.2977920027915,
+      "matches": [
+        "weather",
+        "apple-reminders",
+        "blogwatcher"
+      ],
+      "raw": {
+        "skill": "weather",
+        "confidence": 1.0,
+        "reason": "Matched query terms/semantics against indexed name, description, and SKILL.md text."
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "hybrid_top3",
+      "query": "Use gh to inspect CI logs for the PR",
+      "gold": "github",
+      "pred": "github",
+      "ok": true,
+      "retrieval_ms": 125.94658401212655,
+      "model_ms": 2423.7347499874886,
+      "matches": [
+        "github",
+        "gh-issues",
+        "session-logs"
+      ],
+      "raw": {
+        "skill": "github",
+        "confidence": 1.0,
+        "reason": "Matched query terms/semantics against indexed name, description, and SKILL.md text."
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "hybrid_top3",
+      "query": "Open a GitHub issue and watch reviews",
+      "gold": "gh-issues",
+      "pred": "github",
+      "ok": false,
+      "retrieval_ms": 117.72320800810121,
+      "model_ms": 2452.2328749881126,
+      "matches": [
+        "gh-issues",
+        "github",
+        "camsnap"
+      ],
+      "raw": {
+        "skill": "github",
+        "confidence": 0.904559,
+        "reason": "Matched query terms/semantics against indexed name, description, and SKILL.md text."
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "hybrid_top3",
+      "query": "Create or improve an AgentSkill for this workflow",
+      "gold": "skill-creator",
+      "pred": "skill-creator",
+      "ok": true,
+      "retrieval_ms": 119.91300000227056,
+      "model_ms": 2645.3448749962263,
+      "matches": [
+        "skill-creator",
+        "find-skills",
+        "apple-reminders"
+      ],
+      "raw": {
+        "skill": "skill-creator",
+        "confidence": 0.956058,
+        "reason": "Matched query terms/semantics against indexed name, description, and SKILL.md text."
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "hybrid_top3",
+      "query": "Remote-control the tmux pane and scrape the CLI output",
+      "gold": "tmux",
+      "pred": "tmux",
+      "ok": true,
+      "retrieval_ms": 122.97679198672995,
+      "model_ms": 2478.47245898447,
+      "matches": [
+        "tmux",
+        "1password",
+        "mcporter"
+      ],
+      "raw": {
+        "skill": "tmux",
+        "confidence": 1.0,
+        "reason": "Matched query terms/semantics against indexed name, description, and SKILL.md text."
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "hybrid_top3",
+      "query": "Extract frames from this mp4 video",
+      "gold": "video-frames",
+      "pred": "video-frames",
+      "ok": true,
+      "retrieval_ms": 122.21866598702036,
+      "model_ms": 2479.794540995499,
+      "matches": [
+        "video-frames",
+        "gifgrep",
+        "camsnap"
+      ],
+      "raw": {
+        "skill": "video-frames",
+        "confidence": 1.0,
+        "reason": "Matched query terms/semantics against indexed name, description, and SKILL.md text."
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "hybrid_top3",
+      "query": "Transcribe this local audio file without an API key",
+      "gold": "openai-whisper",
+      "pred": "openai-whisper",
+      "ok": true,
+      "retrieval_ms": 93.3254580013454,
+      "model_ms": 2042.0650409942027,
+      "matches": [
+        "openai-whisper-api",
+        "openai-whisper",
+        "summarize"
+      ],
+      "raw": {
+        "skill": "openai-whisper",
+        "confidence": 0.816542,
+        "reason": "read installed skill"
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "hybrid_top3",
+      "query": "Find an installable skill for Kubernetes deployment",
+      "gold": "find-skills",
+      "pred": "find-skills",
+      "ok": true,
+      "retrieval_ms": 89.68666600412689,
+      "model_ms": 2709.76904098643,
+      "matches": [
+        "find-skills",
+        "skill-router",
+        "skill-creator"
+      ],
+      "raw": {
+        "skill": "find-skills",
+        "confidence": 1.0,
+        "reason": "Matched query terms/semantics against indexed name, description, and SKILL.md text."
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "hybrid_top3",
+      "query": "Search ClawHub for a memory retrieval skill",
+      "gold": "clawhub",
+      "pred": "clawhub",
+      "ok": true,
+      "retrieval_ms": 123.78049999824725,
+      "model_ms": 2818.4923749940936,
+      "matches": [
+        "clawhub",
+        "skill-router",
+        "mempalace-openclaw"
+      ],
+      "raw": {
+        "skill": "clawhub",
+        "confidence": 0.906469,
+        "reason": "Matched query terms/semantics against indexed name, description, and SKILL.md text."
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "hybrid_top3",
+      "query": "What is the capital of France?",
+      "gold": null,
+      "pred": "summarize",
+      "ok": false,
+      "retrieval_ms": 131.16279197856784,
+      "model_ms": 2543.5964170028456,
+      "matches": [
+        "skill-creator",
+        "node-connect",
+        "summarize"
+      ],
+      "raw": {
+        "skill": "summarize",
+        "confidence": 0.779804,
+        "reason": "Matched query terms/semantics against indexed name, description, and SKILL.md text."
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "hybrid_top3",
+      "query": "Tell me a joke about shiba inu dogs",
+      "gold": null,
+      "pred": "find-skills",
+      "ok": false,
+      "retrieval_ms": 118.97708399919793,
+      "model_ms": 2660.1678330043796,
+      "matches": [
+        "gh-issues",
+        "apple-reminders",
+        "find-skills"
+      ],
+      "raw": {
+        "skill": "find-skills",
+        "confidence": 0.699292,
+        "reason": "Matched query terms/semantics against indexed name, description, and SKILL.md text."
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "hybrid_top3",
+      "query": "What is two plus two?",
+      "gold": null,
+      "pred": "gog",
+      "ok": false,
+      "retrieval_ms": 122.61537500307895,
+      "model_ms": 2425.815334019717,
+      "matches": [
+        "gog",
+        "notion",
+        "video-frames"
+      ],
+      "raw": {
+        "skill": "gog",
+        "confidence": 0.920472,
+        "reason": "Matched query terms/semantics against indexed name, description, and SKILL.md text."
+      }
+    },
+    {
+      "model": "llama3.2:latest",
+      "mode": "hybrid_top3",
+      "query": "Summarize this sentence in fewer words",
+      "gold": null,
+      "pred": "summarize",
+      "ok": false,
+      "retrieval_ms": 116.21808301424608,
+      "model_ms": 2527.7695000113454,
+      "matches": [
+        "summarize",
+        "oracle",
+        "model-usage"
+      ],
+      "raw": {
+        "skill": "summarize",
+        "confidence": 0.907867,
+        "reason": "Matched query terms/semantics against indexed name, description, and SKILL.md text."
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "capability": "model.run",
+  "transport": "local",
+  "provider": "ollama",
+  "model": "gemma4:e2b",
+  "attempts": [],
+  "outputs": [
+    {
+      "text": "I do not have access to previous personal conversations, so I cannot recall what was decided yesterday about Obsidian as the source of truth.",
+      "mediaUrl": null
+    }
+  ]
+}

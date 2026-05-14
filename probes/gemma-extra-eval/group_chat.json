@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "capability": "model.run",
+  "transport": "local",
+  "provider": "ollama",
+  "model": "gemma4:e2b",
+  "attempts": [],
+  "outputs": [
+    {
+      "text": "Keep chatting.",
+      "mediaUrl": null
+    }
+  ]
+}

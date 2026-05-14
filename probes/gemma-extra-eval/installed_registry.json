@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "capability": "model.run",
+  "transport": "local",
+  "provider": "ollama",
+  "model": "gemma4:e2b",
+  "attempts": [],
+  "outputs": [
+    {
+      "text": "*   **Installed:** The PDF document located at `/x/pdf/SKILL.md` is confirmed as installed evidence from the local file system.\n*   **Candidate:** The `foo/pdf-helper` program found via registry search is a candidate for installation, evidenced by 1000 recorded installs, but its active installation status is not confirmed by this search alone.",
+      "mediaUrl": null
+    }
+  ]
+}
